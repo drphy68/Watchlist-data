@@ -77,8 +77,8 @@
   "source": "yahoo",
   "source_code": "DX-Y.NYB",
   "rows": 754,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "OANDA:XAUUSD": {
   "status": "ok",
@@ -86,8 +86,8 @@
   "source": "yahoo",
   "source_code": "GC=F",
   "rows": 754,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "NASDAQ:NVDA": {
   "status": "ok",
@@ -734,17 +734,17 @@
   "source": "yahoo",
   "source_code": "D05.SI",
   "rows": 753,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SGX:ES3": {
   "status": "ok",
   "file": "SGX_ES3.csv",
   "source": "yahoo",
   "source_code": "ES3.SI",
-  "rows": 753,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 752,
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SGX:C6L": {
   "status": "ok",
@@ -752,8 +752,8 @@
   "source": "yahoo",
   "source_code": "C6L.SI",
   "rows": 753,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:9926": {
   "status": "ok",
@@ -761,8 +761,8 @@
   "source": "yahoo",
   "source_code": "9926.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "NASDAQ:TSLA": {
   "status": "ok",
@@ -787,9 +787,9 @@
   "file": "BITSTAMP_BTCUSD.csv",
   "source": "yahoo",
   "source_code": "BTC-USD",
-  "rows": 1097,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 1096,
+  "first": "2023-12-09",
+  "last": "2026-12-09"
  },
  "NASDAQ:QUBT": {
   "status": "ok",
@@ -896,8 +896,8 @@
   "source": "yahoo",
   "source_code": "NQ=F",
   "rows": 754,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "CBOE:UVIX": {
   "status": "ok",
@@ -1382,17 +1382,17 @@
   "source": "yahoo",
   "source_code": "00845B.TWO",
   "rows": 727,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "TWSE:00885": {
   "status": "ok",
   "file": "TWSE_00885.csv",
   "source": "yahoo",
   "source_code": "00885.TW",
-  "rows": 727,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 726,
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:0700": {
   "status": "ok",
@@ -1400,8 +1400,8 @@
   "source": "yahoo",
   "source_code": "0700.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:1211": {
   "status": "ok",
@@ -1409,8 +1409,8 @@
   "source": "yahoo",
   "source_code": "1211.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:1477": {
   "status": "ok",
@@ -1418,26 +1418,26 @@
   "source": "yahoo",
   "source_code": "1477.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "TSE:268A": {
   "status": "ok",
   "file": "TSE_268A.csv",
   "source": "yahoo",
   "source_code": "268A.T",
-  "rows": 515,
+  "rows": 516,
   "first": "2024-10-25",
-  "last": "2026-12-08"
+  "last": "2026-12-09"
  },
  "HKEX:2801": {
   "status": "ok",
   "file": "HKEX_2801.csv",
   "source": "yahoo",
   "source_code": "2801.HK",
-  "rows": 736,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 735,
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SZSE:300122": {
   "status": "ok",
@@ -1445,8 +1445,8 @@
   "source": "yahoo",
   "source_code": "300122.SZ",
   "rows": 726,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SZSE:300142": {
   "status": "ok",
@@ -1454,8 +1454,8 @@
   "source": "yahoo",
   "source_code": "300142.SZ",
   "rows": 726,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SZSE:300601": {
   "status": "ok",
@@ -1463,26 +1463,26 @@
   "source": "yahoo",
   "source_code": "300601.SZ",
   "rows": 726,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:3067": {
   "status": "ok",
   "file": "HKEX_3067.csv",
   "source": "yahoo",
   "source_code": "3067.HK",
-  "rows": 736,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 735,
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:3088": {
   "status": "ok",
   "file": "HKEX_3088.csv",
   "source": "yahoo",
   "source_code": "3088.HK",
-  "rows": 736,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 735,
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SSE:600196": {
   "status": "ok",
@@ -1490,8 +1490,8 @@
   "source": "yahoo",
   "source_code": "600196.SS",
   "rows": 726,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "TSE:6125": {
   "status": "ok",
@@ -1499,17 +1499,17 @@
   "source": "yahoo",
   "source_code": "6125.T",
   "rows": 730,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "SSE:688755": {
   "status": "ok",
   "file": "SSE_688755.csv",
   "source": "yahoo",
   "source_code": "688755.SS",
-  "rows": 382,
+  "rows": 383,
   "first": "2025-05-16",
-  "last": "2026-12-08"
+  "last": "2026-12-09"
  },
  "HKEX:9626": {
   "status": "ok",
@@ -1517,8 +1517,8 @@
   "source": "yahoo",
   "source_code": "9626.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "HKEX:9988": {
   "status": "ok",
@@ -1526,8 +1526,8 @@
   "source": "yahoo",
   "source_code": "9988.HK",
   "rows": 737,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "first": "2023-12-11",
+  "last": "2026-12-09"
  },
  "LSE:ASC": {
   "status": "ok",
@@ -1552,9 +1552,9 @@
   "file": "MIL_BF-B.csv",
   "source": "yahoo",
   "source_code": "BF.MI",
-  "rows": 599,
+  "rows": 600,
   "first": "2024-07-01",
-  "last": "2026-12-07"
+  "last": "2026-12-08"
  },
  "BME:CLR": {
   "status": "ok",
@@ -1706,9 +1706,9 @@
   "file": "MANA-USD.csv",
   "source": "yahoo",
   "source_code": "MANA-USD",
-  "rows": 1097,
-  "first": "2023-12-08",
-  "last": "2026-12-08"
+  "rows": 1096,
+  "first": "2023-12-09",
+  "last": "2026-12-09"
  },
  "JJC": {
   "status": "failed",
@@ -2004,7 +2004,7 @@
   "last": "2026-12-08"
  },
  "_meta": {
-  "generated_utc": "2026-12-08T22:10:48.653833+00:00",
+  "generated_utc": "2026-12-09T07:03:55.914803+00:00",
   "script_version": "1.3",
   "expected_last_us_session": "2026-12-08",
   "reference_symbol": "AMEX:SPY",
