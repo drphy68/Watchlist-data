@@ -733,36 +733,36 @@
   "file": "SGX_D05.csv",
   "source": "yahoo",
   "source_code": "D05.SI",
-  "rows": 755,
+  "rows": 756,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "SGX:ES3": {
   "status": "ok",
   "file": "SGX_ES3.csv",
   "source": "yahoo",
   "source_code": "ES3.SI",
-  "rows": 753,
+  "rows": 754,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "SGX:C6L": {
   "status": "ok",
   "file": "SGX_C6L.csv",
   "source": "yahoo",
   "source_code": "C6L.SI",
-  "rows": 755,
+  "rows": 756,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:9926": {
   "status": "ok",
   "file": "HKEX_9926.csv",
   "source": "yahoo",
   "source_code": "9926.HK",
-  "rows": 738,
+  "rows": 739,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "NASDAQ:TSLA": {
   "status": "ok",
@@ -787,9 +787,9 @@
   "file": "BITSTAMP_BTCUSD.csv",
   "source": "yahoo",
   "source_code": "BTC-USD",
-  "rows": 1097,
-  "first": "2023-12-17",
-  "last": "2026-12-17"
+  "rows": 1096,
+  "first": "2023-12-18",
+  "last": "2026-12-18"
  },
  "NASDAQ:QUBT": {
   "status": "ok",
@@ -1390,27 +1390,27 @@
   "file": "TWSE_00885.csv",
   "source": "yahoo",
   "source_code": "00885.TW",
-  "rows": 727,
+  "rows": 728,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:0700": {
   "status": "ok",
   "file": "HKEX_0700.csv",
   "source": "yahoo",
   "source_code": "0700.HK",
-  "rows": 738,
+  "rows": 739,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:1211": {
   "status": "ok",
   "file": "HKEX_1211.csv",
   "source": "yahoo",
   "source_code": "1211.HK",
-  "rows": 738,
+  "rows": 739,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:1477": {
   "status": "ok",
@@ -1426,9 +1426,9 @@
   "file": "TSE_268A.csv",
   "source": "yahoo",
   "source_code": "268A.T",
-  "rows": 522,
+  "rows": 523,
   "first": "2024-10-25",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:2801": {
   "status": "ok",
@@ -1471,9 +1471,9 @@
   "file": "HKEX_3067.csv",
   "source": "yahoo",
   "source_code": "3067.HK",
-  "rows": 736,
+  "rows": 737,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:3088": {
   "status": "ok",
@@ -1498,9 +1498,9 @@
   "file": "TSE_6125.csv",
   "source": "yahoo",
   "source_code": "6125.T",
-  "rows": 731,
+  "rows": 732,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "SSE:688755": {
   "status": "ok",
@@ -1516,18 +1516,18 @@
   "file": "HKEX_9626.csv",
   "source": "yahoo",
   "source_code": "9626.HK",
-  "rows": 738,
+  "rows": 739,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "HKEX:9988": {
   "status": "ok",
   "file": "HKEX_9988.csv",
   "source": "yahoo",
   "source_code": "9988.HK",
-  "rows": 738,
+  "rows": 739,
   "first": "2023-12-18",
-  "last": "2026-12-17"
+  "last": "2026-12-18"
  },
  "LSE:ASC": {
   "status": "ok",
@@ -1706,9 +1706,9 @@
   "file": "MANA-USD.csv",
   "source": "yahoo",
   "source_code": "MANA-USD",
-  "rows": 1097,
-  "first": "2023-12-17",
-  "last": "2026-12-17"
+  "rows": 1096,
+  "first": "2023-12-18",
+  "last": "2026-12-18"
  },
  "JJC": {
   "status": "failed",
@@ -2004,19 +2004,21 @@
   "last": "2026-12-17"
  },
  "_meta": {
-  "generated_utc": "2026-12-17T16:42:27.581304+00:00",
+  "generated_utc": "2026-12-18T01:50:06.707266+00:00",
   "script_version": "1.3",
-  "expected_last_us_session": "2026-12-16",
+  "expected_last_us_session": "2026-12-17",
   "reference_symbol": "AMEX:SPY",
   "reference_symbol_last": "2026-12-17",
-  "reference_symbol_at_expected": false,
+  "reference_symbol_at_expected": true,
   "us_symbols_total": 190,
-  "us_symbols_short": 1,
+  "us_symbols_short": 3,
   "us_symbols_short_examples": [
+   "OTC:ASOMY",
+   "OTC:RGAKF",
    "NASDAQ:ROKU"
   ],
   "retry_rounds_used": 3,
-  "kept_previous": 23,
+  "kept_previous": 189,
   "source_counts": {
    "yahoo": 221
   },
