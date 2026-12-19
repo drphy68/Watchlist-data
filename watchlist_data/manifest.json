@@ -787,9 +787,9 @@
   "file": "BITSTAMP_BTCUSD.csv",
   "source": "yahoo",
   "source_code": "BTC-USD",
-  "rows": 1097,
-  "first": "2023-12-18",
-  "last": "2026-12-18"
+  "rows": 1096,
+  "first": "2023-12-19",
+  "last": "2026-12-19"
  },
  "NASDAQ:QUBT": {
   "status": "ok",
@@ -877,8 +877,8 @@
   "file": "NASDAQ_NDX.csv",
   "source": "yahoo",
   "source_code": "^NDX",
-  "rows": 754,
-  "first": "2023-12-18",
+  "rows": 753,
+  "first": "2023-12-19",
   "last": "2026-12-18"
  },
  "SPCFD:SPX": {
@@ -886,8 +886,8 @@
   "file": "SPCFD_SPX.csv",
   "source": "yahoo",
   "source_code": "^SPX",
-  "rows": 754,
-  "first": "2023-12-18",
+  "rows": 753,
+  "first": "2023-12-19",
   "last": "2026-12-18"
  },
  "NQ=F": {
@@ -1300,8 +1300,8 @@
   "file": "OTC_TCEHY.csv",
   "source": "yahoo",
   "source_code": "TCEHY",
-  "rows": 754,
-  "first": "2023-12-18",
+  "rows": 753,
+  "first": "2023-12-19",
   "last": "2026-12-18"
  },
  "NYSE:EDU": {
@@ -1543,8 +1543,8 @@
   "file": "OTC_ASOMY.csv",
   "source": "yahoo",
   "source_code": "ASOMY",
-  "rows": 753,
-  "first": "2023-12-18",
+  "rows": 752,
+  "first": "2023-12-19",
   "last": "2026-12-17"
  },
  "MIL:BF-B": {
@@ -1706,9 +1706,9 @@
   "file": "MANA-USD.csv",
   "source": "yahoo",
   "source_code": "MANA-USD",
-  "rows": 1097,
-  "first": "2023-12-18",
-  "last": "2026-12-18"
+  "rows": 1096,
+  "first": "2023-12-19",
+  "last": "2026-12-19"
  },
  "JJC": {
   "status": "failed",
@@ -2004,20 +2004,21 @@
   "last": "2026-12-18"
  },
  "_meta": {
-  "generated_utc": "2026-12-18T16:28:33.980604+00:00",
+  "generated_utc": "2026-12-19T01:36:14.295214+00:00",
   "script_version": "1.3",
-  "expected_last_us_session": "2026-12-17",
+  "expected_last_us_session": "2026-12-18",
   "reference_symbol": "AMEX:SPY",
   "reference_symbol_last": "2026-12-18",
-  "reference_symbol_at_expected": false,
+  "reference_symbol_at_expected": true,
   "us_symbols_total": 190,
-  "us_symbols_short": 2,
+  "us_symbols_short": 3,
   "us_symbols_short_examples": [
+   "OTC:ASOMY",
    "OTC:RGAKF",
    "NASDAQ:ROKU"
   ],
   "retry_rounds_used": 3,
-  "kept_previous": 23,
+  "kept_previous": 192,
   "source_counts": {
    "yahoo": 221
   },
