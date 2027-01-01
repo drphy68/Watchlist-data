@@ -742,7 +742,7 @@
   "file": "SGX_ES3.csv",
   "source": "yahoo",
   "source_code": "ES3.SI",
-  "rows": 753,
+  "rows": 754,
   "first": "2024-01-02",
   "last": "2026-12-31"
  },
@@ -1390,7 +1390,7 @@
   "file": "TWSE_00885.csv",
   "source": "yahoo",
   "source_code": "00885.TW",
-  "rows": 726,
+  "rows": 727,
   "first": "2024-01-02",
   "last": "2026-12-31"
  },
@@ -1435,7 +1435,7 @@
   "file": "HKEX_2801.csv",
   "source": "yahoo",
   "source_code": "2801.HK",
-  "rows": 736,
+  "rows": 737,
   "first": "2024-01-02",
   "last": "2026-12-31"
  },
@@ -1471,7 +1471,7 @@
   "file": "HKEX_3067.csv",
   "source": "yahoo",
   "source_code": "3067.HK",
-  "rows": 736,
+  "rows": 737,
   "first": "2024-01-02",
   "last": "2026-12-31"
  },
@@ -1480,7 +1480,7 @@
   "file": "HKEX_3088.csv",
   "source": "yahoo",
   "source_code": "3088.HK",
-  "rows": 737,
+  "rows": 738,
   "first": "2024-01-02",
   "last": "2026-12-31"
  },
@@ -2004,7 +2004,7 @@
   "last": "2026-12-31"
  },
  "_meta": {
-  "generated_utc": "2027-01-01T09:10:22.698483+00:00",
+  "generated_utc": "2027-01-01T18:21:07.564860+00:00",
   "script_version": "1.3",
   "expected_last_us_session": "2026-12-31",
   "reference_symbol": "AMEX:SPY",
@@ -2016,7 +2016,7 @@
    "NASDAQ:ROKU"
   ],
   "retry_rounds_used": 3,
-  "kept_previous": 7,
+  "kept_previous": 2,
   "source_counts": {
    "yahoo": 221
   },
